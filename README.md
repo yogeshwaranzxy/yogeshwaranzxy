@@ -1,3 +1,4 @@
+
 <!--
 **yogeshwaranzxy/yogeshwa
 <!--
@@ -7,8 +8,7 @@
 =========================================================
 -->
 
-<!-- HEADER BANNER -->
-<p align="center">
+<!-- HEADER BANNER --><p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
       srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Yogeshwaran.R&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20ECE%20Student%20%7C%20Tech%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn">
@@ -16,7 +16,6 @@
       width="100%" alt="Pink Header Banner"/>
   </picture>
 </p>
-
 <!-- INTRODUCTION -->
 <h1 align="center">Hey there, I'm Yogeshwaran.R👋</h1>
 
