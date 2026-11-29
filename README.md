@@ -72,10 +72,7 @@ I enjoy exploring new technologies, developing creative projects, and turning id
 <td width="35%" align="center" valign="middle">
 
 <!-- YOUR PERSONAL PHOTO -->
-<img src="assets/profile.png"
-     width="100%"
-     alt="Yogeshwaran - Professional Profile Photo"
-     style="border-radius:15px;"/>
+ <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/b2d8ce2f-061c-49a4-ba2e-d56e822da966" />
 
 </td>
 </tr>
