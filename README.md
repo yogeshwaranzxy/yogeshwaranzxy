@@ -1,6 +1,6 @@
 
 <!--
-**yogeshwaranzxy/yogeshwa
+**yogeshwaranzxy/yogeshwan 
 <!--
 =========================================================
  GITHUB PROFILE README - YOGESHWARAN
@@ -17,7 +17,7 @@
   </picture>
 </p>
 <!-- INTRODUCTION -->
-<h1 align="center">Hey there, I'm Yogeshwaran.R👋</h1>
+<h1 align="center">Hey I'm Yogeshwaran.R👋</h1>
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineering+Student;Aspiring+Software+Developer;AI+%26+Technology+Enthusiast;Building+Ideas+Into+Reality;Always+Learning+Something+New!"
